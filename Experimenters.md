@@ -61,7 +61,7 @@ The node runs all of these through a website, so you can simply control devices 
 
 As you log in to the node home page you see an overview of the devices/platform. Here is an example in our lab:
 
-![Platform](http://gilestrolab.github.io/ethoscope/img/wiki/node-homepage.png)
+![Node homepage](http://gilestrolab.github.io/ethoscope/img/wiki/node-homepage.png)
 
 
 I have annotated the three important regions:
