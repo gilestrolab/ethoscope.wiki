@@ -24,7 +24,7 @@ Each device is effectively a small computer. It is important to understand that 
 # Arenas
 
 The arena is the container where experimental animals will be held. 
-It defines your experimental paradigm more than anything, so you ae quite likely to use different arenas to ask particular questions.
+It defines your experimental paradigm more than anything, so you are quite likely to use different arenas to ask particular questions.
 This is an example of an arena that can hold 20 fruit flies in 3x5x65 mm tubes:
 
 ![Arena](http://gilestrolab.github.io/ethoscope/img/wiki/ethoscope-arena.png)
