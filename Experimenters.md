@@ -25,7 +25,7 @@ The arena is the container where experimental animals will be held.
 It defines your experimental paradigm more than anything, so you ae quite likely to use different arenas to ask particular questions.
 This is an example of an arena that can hold 20 fruit flies in 3x5x65 mm tubes:
 
-![Device](http://gilestrolab.github.io/ethoscope/img/wiki/ethoscope-arena.png)
+![Arena](http://gilestrolab.github.io/ethoscope/img/wiki/ethoscope-arena.png)
 
 I splitted the image to show day (left) and night (right) vision. 
 A few important things about arenas:
@@ -36,14 +36,22 @@ A few important things about arenas:
 * The **top-left corner** of the image is always the corner with **no target**.
 
 
+# Ethoscope Platform
+
+The whole point of ethoscopes is that you can have many running independently. 
+However, you need a way to start/stop/orchestrate them all.
+The platform has a central computer, that we call **The Node** dedicated to this task.
+Here is a simple diagram showing how the platform works:
 
 
+It provides a **web interface** that:
+
+![Platform](http://gilestrolab.github.io/ethoscope/img/wiki/ethoscope-platform.png)
+
+* **Lists** all detected devices
+* **Controls** a specific device (Select/Preview/Start/Stop)
+* Silently **synchronises** and centralises the data from each device
 
 
-
-
-
-
-
-
+The node runs all of these through a website, so you can simply control devices from your web browser as long as you connect to the same network and visit the node's address ("http://node" by default).
 
