@@ -13,7 +13,7 @@ Ethoscopes are small devices based on [Raspberry pi](https://www.raspberrypi.org
 They look like this:
 
 
-![Device](//gilestrolab.github.io/ethoscope/img/wiki/ethoscope-device.png)
+![Device](http://gilestrolab.github.io/ethoscope/img/wiki/ethoscope-device.png)
 
 
 
