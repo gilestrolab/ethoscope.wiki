@@ -63,7 +63,6 @@ As you log in to the node home page you see an overview of the devices/platform.
 
 ![Homepage](http://gilestrolab.github.io/ethoscope/img/wiki/node-homepage.png)
 
-
 I have annotated the three important regions:
 
 A. Gives general information about the platform. Specifically, how many devices are detected, and what they are doing. In addition, it show the time. The time on the platform (i.e. the node) and the time on the machine you are accessing the node form (e.g. a tablet/phone) may be different.
