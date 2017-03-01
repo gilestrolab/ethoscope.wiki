@@ -10,7 +10,7 @@ Other pages explain how to [set up an ethoscope](Builders) and [contribute to de
 
 You are also expected to have already read the [experimenter documentation](Experimenters)
 
-# Set up a wireless Network # {#net}
+# Set up a wireless Network<a name="net"></a>
 
 ## Router
 
