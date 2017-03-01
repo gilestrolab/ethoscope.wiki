@@ -5,7 +5,9 @@ In this page, we will learn:
 * How multiple ethoscopes are orchestrated by a node
 * How to start an experiment
 * How to start a video
-* What are modules
+* How to read error messages
+* Working with modules
+
 
 **Other pages** explain how to [assemble](Builders) them and [set up the platform](Maintainers).
 
@@ -54,4 +56,28 @@ It provides a **web interface** that:
 
 
 The node runs all of these through a website, so you can simply control devices from your web browser as long as you connect to the same network and visit the node's address ("http://node" by default).
+
+# Starting an experiment
+
+As you log in to the node home page you see an overview of the devices/platform. Here is an example in our lab:
+
+![Platform](http://gilestrolab.github.io/ethoscope/img/wiki/ethoscope-platform.png)
+
+
+I have annotated the three important regions:
+
+A. Gives general information about the platform. Specifically, how many devices are detected, and what they are doing. In addition, it show the time. The time on the platform (i.e. the node) and the time on the machine you are accessing the node form (e.g. a tablet/phone) may be different.
+**All devices get their time from the node**. Also, most likely, your platform will run on GMT/UTC timezone.
+At first, this seems a bit confusing, but it will save a **lot** of trouble. Otherwise, for instance, you could run through big issues if you changed from summer to winter time in the middle of an experiment. The bottom line is that **we stick to GMT/UTC** as a "platform time".
+
+B. Is search box to filter devices in C. It filters all fields. Here, I wrote `ETHOSCOPE_02`, so il list names starting with `ETHOSCOPE_02` (that is number [20-29]). You could also write `stopped` and list all "stopped" devices, or filter by user... It saves time and prevent errors when you have many devices.
+
+C. Is a table listing all devices.
+It shows how long each device has been in its status ("stopped"/"running"/...), When there data was backed up last. Who is the current user and where it is (this is defined manually when starting). `ip` and `id` fields are technical details mostly for the maintainers.
+
+
+
+
+
+
 
