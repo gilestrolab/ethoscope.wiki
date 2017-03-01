@@ -59,13 +59,13 @@ The node runs all of these through a website, so you can simply control devices 
 
 # Starting an experiment
 
-As you log in to the node home page you see an overview of the devices/platform. Here is an example in our lab:
+As you open the node home page you see an overview of the devices/platform. Here is an example in our lab:
 
 ![Homepage](http://gilestrolab.github.io/ethoscope/img/wiki/node-homepage.png)
 
 I have annotated the three important regions:
 
-A. Gives general information about the platform. Specifically, how many devices are detected, and what they are doing. In addition, it show the time. The time on the platform (i.e. the node) and the time on the machine you are accessing the node form (e.g. a tablet/phone) may be different.
+A. Gives general information about the platform. Specifically, how many devices are detected, and what they are doing. In addition, it show the time. The time on the platform (i.e. the node) and the time on the machine you are accessing the node from (e.g. a tablet/phone) may be different.
 **All devices get their time from the node**. Also, most likely, your platform will run on [GMT/UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) timezone.
 At first, this seems a bit confusing, but it will save a **lot** of trouble. Otherwise, for instance, you could run through big issues if you changed from summer to winter time in the middle of an experiment. The bottom line is that **we stick to GMT/UTC** as a "platform time".
 
