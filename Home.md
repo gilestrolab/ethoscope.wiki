@@ -12,7 +12,7 @@ Preferably, you have basic knowledge of networks and some familiarity with Linux
 You want to build ethoscopes, arenas and modules that were *already developed*.
 You have can do a bit of soldering, 3d printing and laser cutting.
 
-# [Developers](Developers)
+## [Developers](Developers)
 You would like to contribute to the development of the platform, build new modules, arenas or add functionalities. You have experience with of `python`, `Linux`, CAD, electronics (not necessarily all of those)...
 
 
