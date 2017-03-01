@@ -8,7 +8,7 @@ You would like to learn how to use a platform that is *already setup* in your la
 You would like to install a new platform (build devices, set up a network...).
 Preferably, you have basic knowledge of networks and some familiarity with Linux/Unix operating systems.
 
-# [Ethscope for builders](Builders)
+# [Ethoscope for builders](Builders)
 You want to build ethoscopes, arenas and modules that were *already developed*.
 You have can do a bit of soldering, 3d printing and laser cutting.
 
