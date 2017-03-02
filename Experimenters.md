@@ -1,9 +1,9 @@
 In this page, we will learn:
 
-* What is an ethoscope
-* What are arenas
-* How multiple ethoscopes are orchestrated by a node
-* How to start an experiment
+* [What is an ethoscope](the-ethoscope-device)
+* [What are arenas](arenas)
+* [How multiple ethoscopes are orchestrated by a node](the-ethoscope-platform)
+* [How to start an experiment](starting-an-experiment)
 * How to start a video
 * How to read error messages
 * Working with modules
@@ -38,7 +38,7 @@ A few important things about arenas:
 * The **top-left corner** of the image is always the corner with **no target**.
 
 
-# Ethoscope Platform
+# The Ethoscope Platform
 
 The whole point of ethoscopes is that you can have many running independently. 
 However, you need a way to start/stop/orchestrate them all.
@@ -75,9 +75,18 @@ C. Is a table listing all devices.
 It shows how long each device has been in its status ("stopped"/"running"/...), When there data was backed up last. Who is the current user and where it is (this is defined manually when starting). `ip` and `id` fields are technical details mostly for the maintainers.
 
 
+As you **click on a device name**, you enter the control page for this machine.
+Here, you can, amongst other things, **start tracking**, **record video** and ** power off** the machine.
+
+# Starting an experiment
+
+Before you start you experiment, you want to check:
+
+* s
+* s
+* s
+
+When you click on start tracking...
 
 
 
-
-
--
