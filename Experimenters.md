@@ -82,11 +82,21 @@ Here, you can, amongst other things, **start tracking**, **record video** and **
 
 Before you start you experiment, you want to check:
 
-* s
-* s
-* s
+* That the machine is plugged and detected by the network (it should appear as "stopped" on the home page)
+* The arena is in place, well illuminated, and the targets are not occluded
+* ...
 
-When you click on start tracking...
+When you click on start tracking, a "form" should appear:
+
+
+It has four parts:
+
+* **Experimental information** -- The are used as metadata. It is important to fill them if you want to keep track of who is using deviced, and where they are.
+* **Interactor**/stimulator -- This field is only relevant when you use **feed back loop** modules. If you perform just tracking (no stimulus delivery), select the `DefaultStimulator` (which does nothing). The others rely on specific hardware modules -- which we will not cover on this page.
+* **ROI builder** --  This decides how to build the ROIs from the targets.
+* **Tracker** -- which algorithm to use for tracking (only one available as of 01/03/2017)
+
+In general, you can click on the "`+`" to display the description of an option/module.
 
 
 
