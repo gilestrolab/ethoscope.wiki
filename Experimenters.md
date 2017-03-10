@@ -101,7 +101,7 @@ In general, you can click on the "`+`" to display the description of an option/m
 
 # Taking videos
 
-![Video form](http://gilestrolab.github.io/ethoscope/img/wiki/starting-ethoscope.png)
+![Video form](http://gilestrolab.github.io/ethoscope/img/wiki/starting-video.png)
 
 # Error messages
 
