@@ -4,9 +4,10 @@ In this page, we will learn:
 * [What are arenas](arenas)
 * [How multiple ethoscopes are orchestrated by a node](the-ethoscope-platform)
 * [How to start an experiment](starting-an-experiment)
-* How to start a video
-* How to read error messages
-* Working with modules
+* [How to start a video](taking-videos)
+* [How to read error messages](error-messages)
+* [Working with modules](modules)
+* [Data analysis](data-analysis)
 
 
 **Other pages** explain how to [assemble](Builders) them and [set up the platform](Maintainers).
@@ -29,7 +30,7 @@ This is an example of an arena that can hold 20 fruit flies in 3x5x65 mm tubes:
 
 ![Arena](http://gilestrolab.github.io/ethoscope/img/wiki/ethoscope-arena.png)
 
-I splitted the image to show day (left) and night (right) vision. 
+I split the image to show day (left) and night (right) vision. 
 A few important things about arenas:
 
 * An arena contains **Regions Of Interest** (ROIs).
@@ -83,20 +84,53 @@ Here, you can, amongst other things, **start tracking**, **record video** and **
 Before you start you experiment, you want to check:
 
 * That the machine is plugged and detected by the network (it should appear as "stopped" on the home page)
-* The arena is in place, well illuminated, and the targets are not occluded
-* ...
+* That the arena is in place, well illuminated, and the targets are not occluded
 
 When you click on start tracking, a "form" should appear:
 
+![Experiment form](http://gilestrolab.github.io/ethoscope/img/wiki/starting-ethoscope.png)
 
 It has four parts:
 
-* **Experimental information** -- The are used as metadata. It is important to fill them if you want to keep track of who is using deviced, and where they are.
+* **Experimental information** -- The are used as metadata. It is important to fill them if you want to keep track of who is using devices, and where they are.
 * **Interactor**/stimulator -- This field is only relevant when you use **feed back loop** modules. If you perform just tracking (no stimulus delivery), select the `DefaultStimulator` (which does nothing). The others rely on specific hardware modules -- which we will not cover on this page.
 * **ROI builder** --  This decides how to build the ROIs from the targets.
 * **Tracker** -- which algorithm to use for tracking (only one available as of 01/03/2017)
 
 In general, you can click on the "`+`" to display the description of an option/module.
 
+# Taking videos
+
+![Video form](http://gilestrolab.github.io/ethoscope/img/wiki/starting-ethoscope.png)
+
+# Error messages
+
+If you start many machine, you will have, at some point, some errors you need to fix.
+Most of the time, the user interface will report the error and try to help you to fix it.
+
+This is an example of a reported error:
+
+![Target Error](http://gilestrolab.github.io/ethoscope/img/wiki/target-error.png)
+
+The error is reported alongside an image, and you can see quite clearly that one of the targets is partially outside of the image. In addition, the error message, in red, states "...".
+In this case, it is quite simple, you need to physically move the arena.
+
+The common type of errors are:
+
+* Something went wrong because of the target not being detected properly.
+* You entered unexpected values in some of the forms (e.g. letters instead of numbers, fancy characters, a scheduler that is supposed to stop in the past...)
+* The ethoscope cannot communicate with a module(See next section). This could mean the module is not powered or not connected to the ethoscope.
+* More rarely, you will have a more obscure error for which you may need help from your maintainer. When appropriate, rebooting the device can also help.
 
 
+# Modules
+
+Sometimes, you will want to work with modules that can deliver stimuli in real-time feedback loops.
+Many things depend a lot on what module you will be using, and you should be aware of the specific requirements of your device. However, there are also general points:
+* **Warm-up** -- most modules will perform a "warm-up" round as you start tracking. This generally sends dummy stimuli in a set order. This allows you to check that stimuli delivery is working, and that is is performed in **the right order** (i.e.you have not mismapped ROIs).
+* **Scheduler** -- All modules will allow you to define a time window when to perform the dynamic stimulus delivery. For instance, often you will want a baseline of several hours or days, and then perform your feedback loop experiment. There is a user interface calendar allowing you to define time windows, but you can also write advanced time window in a simple format. See the [scheduler documentation](Scheduler)
+
+
+# Data analysis
+
+In order to analyse ethoscope data, we have designed an `R` package called `rethomics`. Documentations and tutorial are available on [our website](http://gilestrolab.github.io/ethoscope/rethomics/)
