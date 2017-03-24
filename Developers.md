@@ -1,1 +1,1 @@
-test
+The software documentation lives [here](http://ethoscope.readthedocs.io/en/latest/)
